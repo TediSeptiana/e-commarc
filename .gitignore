@@ -1,0 +1,11 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# XAMPP/PHP specific
+php_error_log
+*.log
+
+# Temp files
+*.tmp
+*.temp
